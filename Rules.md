@@ -13,3 +13,4 @@ The following rules need an explanation, please contribute.
 * [[Duplicate ID name]]
 * [[The for attribute of the label element must refer to a form control]]
 * [[The element is obsolete]]
+* [[A meta element with an http-equiv attribute whose value is X-UA-Compatible must have a content attribute with the value IE=edge.]]
